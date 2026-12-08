@@ -1,3 +1,3 @@
 source: aon-co-jp/open-raid-z-installer
-commit: 4ffcb51df6b30757e192450d36489f85f1c17c30
-updated: 2026-11-27T06:04:42Z
+commit: 02cf6eb6303dd16bdd344e1a52ac74d168dc80ef
+updated: 2026-12-08T08:42:48Z
